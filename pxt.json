@@ -1,5 +1,5 @@
 {
-    "name": "bunny hop",
+    "name": "Dih hop",
     "description": "",
     "dependencies": {
         "device": "*",
@@ -9,7 +9,9 @@
         "main.blocks",
         "main.ts",
         "README.md",
-        "assets.json"
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts"
     ],
     "testFiles": [
         "test.ts"
@@ -25,5 +27,23 @@
     "supportedTargets": [
         "arcade"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#fff7e4",
+        "#f98284",
+        "#C9C9C9",
+        "#ffc384",
+        "#fff7a0",
+        "#87a889",
+        "#b0eb93",
+        "#b0a9e4",
+        "#accce4",
+        "#b3e3da",
+        "#d9c8bf",
+        "#525252",
+        "#ffe6c6",
+        "#dea38b",
+        "#28282e"
+    ]
 }
