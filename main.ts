@@ -7,32 +7,6 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, othe
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     animation.stopAnimation(animation.AnimationTypes.All, bunny)
-    if (bunny.ay == 0) {
-        bunny.setImage(img`
-            ................
-            .....cccccc.....
-            ...cc2222c2c....
-            ..cc2222c222c...
-            ..c222cc2222c...
-            ..cccc2222222c..
-            ..c2222cccc22c..
-            .ccccccc333ccc3.
-            .cc35534f5533c..
-            .c335451f443c...
-            ..c33333444c....
-            ....c544353c....
-            ....c344322c....
-            ...ccc33c55cc...
-            ...cccccccccc...
-            ....cc...ccc....
-            ................
-            ................
-            ................
-            ................
-            `)
-        bunny.vy = -160
-        bunny.ay = gravity
-    }
 })
 sprites.onDestroyed(SpriteKind.Obstacle, function (sprite) {
     info.changeScoreBy(1)
@@ -1001,6 +975,7 @@ function createTree () {
     tree.z = -1
 }
 let grass: Sprite = null
+let jumps = 0
 let projectile: Sprite = null
 let obstacleImage: Image = null
 let tree: Sprite = null
@@ -1012,7 +987,6 @@ let birdFrames: Image[] = []
 let clouds: Image[] = []
 let cloud: Sprite = null
 let bird: Sprite = null
-let gravity = 0
 let bunny: Sprite = null
 scene.setBackgroundColor(15)
 bunny = sprites.create(img`
@@ -1033,7 +1007,7 @@ bunny = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     `, SpriteKind.Player)
-gravity = 400
+let gravity = 400
 bunny.ay = gravity
 bunny.x = 20
 bird = sprites.create(img`
@@ -1095,6 +1069,11 @@ forever(function () {
         }
     }
     pause(1500)
+})
+forever(function () {
+    if (bunny.ay == 0) {
+        jumps = 0
+    }
 })
 game.onUpdateInterval(200, function () {
     if (Math.percentChance(40)) {
