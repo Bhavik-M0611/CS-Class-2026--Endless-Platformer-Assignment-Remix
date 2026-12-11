@@ -6,7 +6,6 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, othe
     game.gameOver(false)
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
-    console.log("")
     animation.stopAnimation(animation.AnimationTypes.All, bunny)
     if (bunny.height == 16) {
         bunny.setImage(img`
@@ -60,7 +59,7 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
             `)
         bunny.vy = -160
         bunny.ay = gravity
-        jumps = 1
+        jumps = 2
     }
 })
 sprites.onDestroyed(SpriteKind.Obstacle, function (sprite) {
@@ -1143,8 +1142,10 @@ forever(function () {
     pause(1500)
 })
 forever(function () {
-    if (bunny.ay == 0) {
-        jumps = 0
+    console.log(bunny.y)
+    if (bunny.y <= 33) {
+        game.setGameOverEffect(false, effects.melt)
+        game.gameOver(false)
     }
 })
 game.onUpdateInterval(200, function () {
