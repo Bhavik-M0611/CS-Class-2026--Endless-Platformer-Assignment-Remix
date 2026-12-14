@@ -1143,7 +1143,7 @@ forever(function () {
 })
 forever(function () {
     console.log(bunny.y)
-    if (bunny.y <= 33) {
+    if (bunny.y <= 30) {
         game.setGameOverEffect(false, effects.melt)
         game.gameOver(false)
     }
