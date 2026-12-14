@@ -5,7 +5,7 @@ controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
     animation.stopAnimation(animation.AnimationTypes.All, bunny)
 })
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, otherSprite) {
-    game.setGameOverEffect(false, effects.bubbles)
+    game.setGameOverEffect(false, effects.dissolve)
     game.gameOver(false)
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
@@ -1268,7 +1268,7 @@ forever(function () {
 forever(function () {
     console.log(bunny.y)
     if (bunny.y <= 30) {
-        game.setGameOverEffect(false, effects.bubbles)
+        game.setGameOverEffect(false, effects.melt)
         game.gameOver(false)
     }
 })
