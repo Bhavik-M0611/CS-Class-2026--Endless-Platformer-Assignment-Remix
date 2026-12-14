@@ -6,6 +6,7 @@ controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
 })
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, otherSprite) {
     game.setGameOverEffect(false, effects.dissolve)
+    game.setGameOverPlayable(false, music.melodyPlayable(music.zapped), false)
     game.gameOver(false)
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
@@ -1269,6 +1270,7 @@ forever(function () {
     console.log(bunny.y)
     if (bunny.y <= 30) {
         game.setGameOverEffect(false, effects.melt)
+        game.setGameOverPlayable(false, music.melodyPlayable(music.sonar), false)
         game.gameOver(false)
     }
 })
