@@ -1,10 +1,13 @@
 namespace SpriteKind {
     export const Obstacle = SpriteKind.create()
+    export const birb = SpriteKind.create()
 }
 controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
-    invincible = 1
-    pause(5000)
-    invincible = 0
+    if (invincible == 0) {
+        invincible = 1
+        pause(5000)
+        invincible = 0
+    }
 })
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, otherSprite) {
     if (invincible == 1) {
@@ -1049,6 +1052,9 @@ function setupFrames () {
         `
     ]
 }
+sprites.onOverlap(SpriteKind.Player, SpriteKind.birb, function (sprite, otherSprite) {
+    info.changeScoreBy(2)
+})
 function createTree () {
     tree = sprites.createProjectileFromSide(trees[randint(0, trees.length - 1)], -50, 0)
     tree.bottom = 100
@@ -1230,15 +1236,10 @@ bird = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
-    `, SpriteKind.Projectile)
+    `, SpriteKind.birb)
 bird.setPosition(160, 20)
 bird.setVelocity(-120, 0)
 setupFrames()
-game.onUpdate(function () {
-    if (bird.x < 0) {
-        bird.setPosition(randint(160, 240), randint(20, 60))
-    }
-})
 game.onUpdate(function () {
     if (bunny.bottom > 105) {
         bunny.bottom = 105
@@ -1250,6 +1251,11 @@ game.onUpdate(function () {
         50,
         true
         )
+    }
+})
+game.onUpdate(function () {
+    if (bird.x < 0) {
+        bird.setPosition(randint(160, 240), randint(20, 60))
     }
 })
 game.onUpdateInterval(2000, function () {
