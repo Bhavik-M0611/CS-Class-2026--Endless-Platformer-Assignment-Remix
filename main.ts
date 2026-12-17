@@ -6,6 +6,8 @@ controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
     if (invincible == 0) {
         invincible = 1
         pause(5000)
+        invincible = 2
+        pause(30000)
         invincible = 0
     }
 })
