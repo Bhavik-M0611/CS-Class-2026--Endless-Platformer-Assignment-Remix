@@ -1,6 +1,6 @@
 # CyberHop
 
-Play it in your browser: https://bhavik-m0611.github.io/CyberHop/
+Play it in your browser: https://bhavik-mah.github.io/CyberHop/
 
 An endless 2D platformer built in Microsoft MakeCode Arcade (TypeScript) for Grade 10 Computer Science in collaboration with [Advik Tomar](https://github.com/adviktomar).
 
