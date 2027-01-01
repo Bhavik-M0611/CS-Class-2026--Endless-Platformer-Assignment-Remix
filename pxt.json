@@ -1,5 +1,6 @@
 {
     "name": "Cyberhop",
+    "version": "1.0.0",
     "description": "Hopping on DIH IDH DIH BHavik Dih",
     "dependencies": {
         "device": "*",
