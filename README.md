@@ -4,7 +4,8 @@ Play it in your browser: [https://bhavik-m0611.github.io/CS-Class-2026--Endless-
 
 An endless 2D platformer built in Microsoft MakeCode Arcade (TypeScript) for Grade 10 Computer Science in collaboration with [Advik Tomar](https://github.com/adviktomar).
 
-<!-- ![Gameplay Screenshot](./assets/gameplay.png) -->
+![Gameplay Screenshot](./assets/gameplay.png)
+![Gameplay Screenshot 2](./assets/gameplay2.png).
 
 ## Controls
 - **Move:** The character moves on its own without you having to press any button.
