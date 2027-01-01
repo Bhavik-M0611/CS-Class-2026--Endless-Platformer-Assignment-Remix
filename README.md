@@ -1,4 +1,4 @@
-# Cyborg Platformer Remix
+# CyberHop
 
 Play it in your browser: https://bhavik-m0611.github.io/CyberHop/
 
