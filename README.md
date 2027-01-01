@@ -1,6 +1,6 @@
 # Cyborg Platformer Remix
 
-Play it in your browser: [https://bhavik-m0611.github.io/CS-Class-2026--Endless-Platformer-Assignment-Remix/](https://bhavik-m0611.github.io/CS-Class-2026--Endless-Platformer-Assignment-Remix/)
+Play it in your browser: https://bhavik-m0611.github.io/CyberHop/
 
 An endless 2D platformer built in Microsoft MakeCode Arcade (TypeScript) for Grade 10 Computer Science in collaboration with [Advik Tomar](https://github.com/adviktomar).
 
@@ -9,8 +9,8 @@ An endless 2D platformer built in Microsoft MakeCode Arcade (TypeScript) for Gra
 
 ## Controls
 - **Move:** The character moves on its own without you having to press any button.
-- **Jump:** `Space`
-- **Action / Ability:** The `A` button is used for jumping in the game and the `B` button is used for invincibility, which can be triggered for 5 seconds with a 30 second interval after using it to avoid spamming.
+- **Jump:** `Space` / `A`
+- **Invincibility:** `B` (5-second duration, 30-second cooldown)
 
 ## What We Built & Modified
 - Designed custom sprites, tiles, and level visuals (`images.g.ts`).
