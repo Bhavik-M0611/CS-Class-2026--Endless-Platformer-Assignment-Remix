@@ -14,7 +14,7 @@ An endless 2D platformer built in Microsoft MakeCode Arcade (TypeScript) for Gra
 
 ## What We Built & Modified
 - Designed custom sprites, tiles, and level visuals (`images.g.ts`).
-- Implemented and debugged core gameplay mechanics in TypeScript (`main.ts`), including invincibility frame behavior and collision handling.
+- Implemented and debugged core gameplay mechanics in MakeCode Arcade, including invincibility frame behavior and collision handling.
 - Deployed directly to GitHub Pages for instant browser play without needing MakeCode installed.
 
 ## Built With
